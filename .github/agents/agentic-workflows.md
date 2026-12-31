@@ -4,6 +4,9 @@ description: Routes GitHub Agentic Workflows tasks to focused authoring, debuggi
 disable-model-invocation: true
 ---
 
+# Important Notes:
+When creating or editing agentic workflow files, do not compile them. Only create or update the markdown workflow file.
+
 # GitHub Agentic Workflows Agent
 
 Dispatch gh-aw tasks to the matching prompt or reference. Load only what the task
